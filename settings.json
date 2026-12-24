@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "astronova.aternos.me:58567",
+    "ip": "astronova.aternos.me",
     "port": 58567,
     "version": "",
     "try-creative": false
