@@ -33,7 +33,7 @@
       "messages": [
         "wellcome to the server",
         "/tellraw @a {\"text\":\"Vote us\",\"color\":\"aqua\",\"bold\":true,\"underlined\":true,\"click_event\":{\"action\":\"open_url\",\"url\":\"https://www.planetminecraft.com/server/astronova-smp-1-21-11-survival-economy-amp-proximity-voice-chat/vote/\"}}",
-        "wait for the staff they will help",
+        "/trigger register set <password> *dont use the <>",
         "/skin set foo_6"
       ]
     },
